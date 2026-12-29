@@ -1,0 +1,934 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>MEX TANIM Logo Drop — টিম লোগো জমা দিন</title>
+<meta name="description" content="MEX TANIM ESPORTS Logo Drop — টিম লোগো, প্লেয়ার ছবি, UID আর Role এক লিংকেই জমা দিন।">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23070707'/%3E%3Cpath d='M12 46V18l12 16 8-11 8 11 12-16v28h-9V32l-11 14L21 32v14z' fill='%23ff2a2a'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500;600;700&family=Archivo:ital,wght@0,600;0,800;1,800;1,900&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#070707; --card:#111111; --card2:#161616; --input:#1a1a1a; --border:#2b2b2b;
+  --text:#ededed; --muted:#9a9a9a; --green:#22c55e; --green2:#1ea05d;
+  --acc:#ff2a2a; --acc2:#b3001b; --accText:#ff4d4d; --accBorder:#5a1418; --accSoft:#2a0d0f;
+  --hero1:#2b0f11; --hero2:#140708; --tagBg:#4a1010; --tagText:#ffb3b3; --glow:rgba(255,42,42,.35);
+}
+html[data-theme="gold"]{--acc:#ffc400;--acc2:#e28004;--accText:#ffd23f;--accBorder:#5a4a14;--accSoft:#2a220d;--hero1:#2b2210;--hero2:#141007;--tagBg:#4a2b10;--tagText:#ffd23f;--glow:rgba(255,196,0,.35)}
+html[data-theme="blue"]{--acc:#2a7fff;--acc2:#0047b3;--accText:#5ea2ff;--accBorder:#14305a;--accSoft:#0d1a2a;--hero1:#0f1e2b;--hero2:#070d14;--tagBg:#10294a;--tagText:#a9ccff;--glow:rgba(42,127,255,.35)}
+html[data-theme="green"]{--acc:#22c55e;--acc2:#0d7a38;--accText:#4ade80;--accBorder:#14532d;--accSoft:#0d2a18;--hero1:#0f2b1a;--hero2:#07140c;--tagBg:#10402a;--tagText:#a7f3c4;--glow:rgba(34,197,94,.35)}
+html[data-theme="purple"]{--acc:#a855f7;--acc2:#6d28d9;--accText:#c084fc;--accBorder:#3b1d5a;--accSoft:#1d0d2a;--hero1:#21102b;--hero2:#0f0714;--tagBg:#2d104a;--tagText:#ddb8ff;--glow:rgba(168,85,247,.35)}
+html[data-theme="orange"]{--acc:#ff7a1a;--acc2:#c24e00;--accText:#ffa25e;--accBorder:#5a2e14;--accSoft:#2a170d;--hero1:#2b1a0f;--hero2:#140b07;--tagBg:#4a2410;--tagText:#ffc9a3;--glow:rgba(255,122,26,.35)}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--text);font-family:"Hind Siliguri","Noto Sans Bengali",system-ui,sans-serif;min-height:100vh;position:relative;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0;background:radial-gradient(720px 420px at 50% -60px,var(--accSoft),transparent 70%);opacity:.85;pointer-events:none;z-index:0}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;cursor:pointer}
+input,select,textarea{font-family:inherit}
+.wrap{max-width:1030px;margin:0 auto;padding:0 16px;position:relative;z-index:1}
+header{border-bottom:1px solid #1c1c1c;position:relative;z-index:2;background:rgba(7,7,7,.72)}
+.hbar{max-width:1030px;margin:0 auto;padding:12px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.brand{display:flex;align-items:center;gap:11px;min-width:0}
+.brand .tile{width:42px;height:42px;flex:0 0 42px;display:grid;place-items:center}
+.brand .tile svg{width:42px;height:42px;display:block}
+.wordmark{font-family:"Archivo",sans-serif;font-style:italic;font-weight:900;font-size:21px;letter-spacing:.2px;line-height:1;white-space:nowrap}
+.wordmark .w1{color:#fff}.wordmark .w2{color:var(--acc)}
+.brandsub{font-size:9.5px;letter-spacing:3.2px;color:var(--muted);font-weight:600;margin-top:3px;white-space:nowrap}
+.pillbadge{display:inline-flex;align-items:center;gap:7px;border:1px solid var(--border);background:#101010;border-radius:999px;padding:6px 13px;font-size:13px;font-weight:600;white-space:nowrap}
+.pillbadge .dot{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 8px var(--green)}
+main{padding:26px 0 10px;position:relative;z-index:1}
+.card{background:var(--card);border:1px solid var(--accBorder);border-radius:16px;padding:24px;box-shadow:0 14px 34px rgba(0,0,0,.45)}
+.hero{background:linear-gradient(160deg,var(--hero1),var(--hero2) 72%);border:1px solid var(--accBorder);border-radius:18px;padding:28px 26px;box-shadow:0 16px 38px rgba(0,0,0,.5);margin-bottom:22px}
+.eyebrow{font-size:11.5px;font-weight:700;letter-spacing:3px;color:var(--accText);text-transform:uppercase}
+h1{font-size:34px;line-height:1.15;font-weight:700;margin:8px 0 6px;word-break:break-word}
+h2{font-size:23px;font-weight:700;line-height:1.3}
+.orgline{display:flex;align-items:center;gap:10px;font-size:16.5px;color:#d8d8d8;margin-top:2px;flex-wrap:wrap}
+.orgline img{width:34px;height:34px;border-radius:8px;object-fit:cover}
+.orgline b{color:#fff}
+.pills{display:flex;flex-wrap:wrap;gap:9px;margin-top:15px}
+.pill{display:inline-flex;align-items:center;gap:6px;background:rgba(0,0,0,.42);border:1px solid var(--accBorder);border-radius:999px;padding:6px 14px;font-size:14px;font-weight:600}
+.progressrow{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:20px;font-weight:600;font-size:15.5px}
+.progressrow .cnt{color:var(--accText);white-space:nowrap}
+.pbar{height:9px;border-radius:99px;background:#262626;margin-top:8px;overflow:hidden}
+.pbar i{display:block;height:100%;border-radius:99px;background:linear-gradient(90deg,var(--acc2),var(--acc));transition:width .5s ease}
+.instruction{margin-top:17px;font-size:15.5px;line-height:1.75;color:#dcdcdc}
+.instruction b{color:#fff;background:var(--accSoft);border:1px solid var(--accBorder);border-radius:6px;padding:0 7px;white-space:nowrap}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.slot{min-width:0;background:var(--card);border:1px solid var(--accBorder);border-top:3px solid var(--acc);border-radius:15px;padding:17px 15px;display:flex;flex-direction:column;box-shadow:0 12px 28px rgba(0,0,0,.42)}
+.slotlabel{font-size:12.5px;font-weight:700;letter-spacing:2.2px;color:var(--accText);text-align:center}
+.slotlogo{width:118px;height:118px;margin:14px auto 4px;border-radius:14px;object-fit:cover;display:block;background:#0b0b0b}
+.slotempty{width:118px;height:118px;margin:14px auto 4px;border:1.6px dashed #3d3d3d;border-radius:14px;display:grid;place-items:center;text-align:center;color:var(--muted);font-size:13px;line-height:1.55;padding:10px}
+.slotempty .lockic{font-size:30px;line-height:1}
+.teamname{text-align:center;font-weight:700;font-size:16.5px;margin-top:11px;word-break:break-word;line-height:1.35;min-height:22px}
+.tagpill{align-self:center;margin-top:7px;background:var(--tagBg);color:var(--tagText);border-radius:999px;padding:2.5px 13px;font-size:12.5px;font-weight:700;letter-spacing:1px}
+.status{text-align:center;margin-top:11px;font-size:14px;font-weight:600;color:var(--muted);line-height:1.6}
+.status .ok{color:var(--green)}
+.status .lockmsg{display:block;font-size:12.8px;color:#c9a0a0;font-weight:500}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;border:0;border-radius:10px;padding:13px 18px;font-size:16px;font-weight:700;background:linear-gradient(180deg,var(--acc),var(--acc2));color:#fff;box-shadow:0 6px 20px var(--glow);transition:transform .12s ease,filter .12s ease;text-align:center}
+.btn:hover{filter:brightness(1.08)}
+.btn:active{transform:scale(.985)}
+.btn.full{width:100%}
+.btn[disabled]{opacity:.55;pointer-events:none}
+.slot .btn{width:100%;margin-top:13px;padding:11px 10px;font-size:15px}
+.btn2{display:inline-flex;align-items:center;justify-content:center;gap:7px;border:1px solid #383838;border-radius:10px;padding:11px 16px;font-size:15px;font-weight:600;background:#181818;color:var(--text);transition:border-color .12s,background .12s;text-align:center}
+.btn2:hover{border-color:var(--acc);color:#fff}
+.linkbox{margin-top:14px;border-top:1px solid #222;padding-top:13px}
+.linkbox+.linkbox{margin-top:12px}
+.linklabel{word-break:break-word;font-size:13px;font-weight:700;color:#e8e8e8;margin-bottom:8px}
+.linkrow{display:flex;gap:7px}
+.linkrow input{flex:1;min-width:0;background:var(--input);border:1px solid #333;border-radius:9px;color:#cfcfcf;font-size:11.5px;padding:9px 9px;outline:none}
+.mini{flex:0 0 auto;border:1px solid #383838;background:#1b1b1b;color:#fff;border-radius:9px;padding:8px 11px;font-size:13px;font-weight:600;white-space:nowrap;display:inline-flex;align-items:center}
+.mini:hover{border-color:var(--acc)}
+.badge{display:block;text-align:center;margin-top:10px;font-size:13.5px;font-weight:700;color:var(--green)}
+.badge.part{color:#f5c518}
+.photonote{margin-top:10px;font-size:12.8px;line-height:1.6;color:#bdbdbd;text-align:center}
+.section{margin-top:26px}
+.section h2{font-size:20px;margin-bottom:6px}
+.section .sub{color:var(--muted);font-size:14.5px;line-height:1.7}
+.btnrow{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}
+.slotlist{background:#0b0b0b;border:1px solid #262626;border-radius:12px;padding:17px;margin-top:16px;font-size:15px;line-height:1.85;white-space:pre-wrap;word-break:break-word;font-family:"Hind Siliguri",sans-serif}
+.colours{display:flex;flex-wrap:wrap;gap:9px;margin-top:14px;align-items:center}
+.colourbtn{border:1px solid #383838;background:#181818;color:#fff;border-radius:999px;padding:8px 17px;font-size:14px;font-weight:600;display:inline-flex;align-items:center;gap:8px}
+.colourbtn i{width:13px;height:13px;border-radius:50%;display:block}
+.colourbtn.sel{border-color:#fff;box-shadow:0 0 0 1px #fff inset}
+label.flabel{display:block;font-size:15px;font-weight:700;margin:18px 0 8px}
+label.flabel .req{color:var(--accText)}
+.finput{width:100%;background:var(--input);border:1px solid #333;border-radius:11px;color:#fff;font-size:16px;padding:13px 14px;outline:none;transition:border-color .12s}
+.finput:focus{border-color:var(--acc)}
+.finput::placeholder{color:#777}
+select.finput{appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M1 1l6 6 6-6' stroke='%239a9a9a' stroke-width='2' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;padding-right:38px}
+.nametag{display:grid;grid-template-columns:1.7fr 1fr;gap:14px}
+.uploadzone{border:1.8px dashed #454545;border-radius:14px;background:#0e0e0e;padding:28px 16px;text-align:center;cursor:pointer;transition:border-color .12s,background .12s}
+.uploadzone:hover,.uploadzone.drag{border-color:var(--acc);background:var(--accSoft)}
+.uploadzone .uz1{font-size:16.5px;font-weight:700}
+.uploadzone .uz2{font-size:13.5px;color:var(--muted);margin-top:6px;line-height:1.65}
+.pasterow{display:flex;gap:9px;margin-top:11px}
+.pastebox{flex:1;min-width:0;border:1.6px dashed #3d3d3d;border-radius:11px;padding:11px 13px;font-size:13.5px;color:#c9c9c9;display:flex;align-items:center;line-height:1.55}
+.previewlogo{width:150px;height:150px;object-fit:cover;border-radius:15px;display:block;margin:16px auto 2px;background:#0b0b0b}
+.helper{font-size:13.8px;color:var(--muted);line-height:1.7;margin-top:13px;text-align:center}
+.helper.left{text-align:left}
+.submitwrap{margin-top:24px}
+.playercard{background:var(--card2);border:1px solid #2a2a2a;border-radius:15px;padding:18px;margin-top:16px}
+.playercard h3{color:var(--accText);font-size:16.5px;font-weight:700;letter-spacing:.4px}
+.playergrid{display:grid;grid-template-columns:158px 1fr;gap:18px;margin-top:14px}
+.photozone{aspect-ratio:620/760;border:1.8px dashed #454545;border-radius:13px;background:#0e0e0e;display:grid;place-items:center;cursor:pointer;overflow:hidden;position:relative;text-align:center;transition:border-color .12s}
+.photozone:hover,.photozone.drag{border-color:var(--acc)}
+.photozone img{width:100%;height:100%;object-fit:cover;display:block}
+.photozone .ph{color:var(--muted);font-size:13.5px;line-height:1.6;padding:10px}
+.photozone .ph .sil{font-size:42px;display:block;line-height:1.15;opacity:.75}
+.filename{font-size:13.5px;color:var(--muted);margin-top:11px}
+.filename b{color:#fff;font-weight:600}
+.modalback{position:fixed;inset:0;background:rgba(0,0,0,.78);z-index:50;display:grid;place-items:center;padding:16px;overflow-y:auto}
+.modal{background:var(--card);border:1px solid var(--accBorder);border-radius:18px;max-width:560px;width:100%;padding:26px 24px;position:relative;box-shadow:0 24px 60px rgba(0,0,0,.65);margin:auto}
+.modal .x{position:absolute;top:13px;right:13px;width:36px;height:36px;border-radius:50%;border:1px solid #383838;background:#1b1b1b;color:#fff;font-size:16px;display:grid;place-items:center;z-index:2}
+.modal h2{padding-right:42px}
+.warnbox{margin-top:16px;border:1px solid var(--accBorder);background:var(--accSoft);border-radius:11px;padding:12px 14px;font-size:13.8px;line-height:1.7;color:#f0d9d9}
+.narrow{max-width:560px;margin:0 auto}
+.center{text-align:center}
+.landhero{text-align:center;padding:44px 24px 36px}
+.landhero h1{font-size:44px}
+.landhero .sub{color:#d5d5d5;font-size:16.5px;line-height:1.8;max-width:620px;margin:10px auto 0}
+.features{max-width:620px;margin:26px auto 0;text-align:left;display:grid;gap:12px}
+.features li{list-style:none;display:flex;gap:11px;font-size:15.5px;line-height:1.65;color:#e2e2e2;background:rgba(0,0,0,.35);border:1px solid #262626;border-radius:12px;padding:13px 16px}
+.features li span:first-child{flex:0 0 auto}
+.landbtns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:30px}
+.landbtns .btn,.landbtns .btn2{min-width:190px;padding:14px 22px;font-size:16.5px}
+.authswitch{text-align:center;margin-top:18px;font-size:15px;color:var(--muted)}
+.authswitch button,.textlink{background:none;border:0;color:var(--accText);font-size:15px;font-weight:700;padding:2px 4px}
+.sessrow{display:flex;align-items:center;gap:14px;flex-wrap:wrap;background:var(--card2);border:1px solid #2a2a2a;border-radius:14px;padding:16px 18px;margin-top:13px}
+.sessrow .grow{flex:1;min-width:180px}
+.sessrow .st{font-weight:700;font-size:17px}
+.sessrow .sm{color:var(--muted);font-size:13.8px;margin-top:2px;line-height:1.6}
+.danger{color:#ff6b6b!important}
+.skel{border:1px solid var(--accBorder);border-radius:18px;padding:52px 24px;text-align:center;color:var(--muted);font-size:16px;background:var(--card)}
+.skelbar{height:13px;border-radius:7px;background:linear-gradient(90deg,#1c1c1c,#2c2c2c,#1c1c1c);background-size:200% 100%;animation:shim 1.3s infinite linear;max-width:420px;margin:0 auto 14px}
+@keyframes shim{to{background-position:-200% 0}}
+.toast{position:fixed;left:50%;bottom:26px;transform:translate(-50%,16px);background:#1d1d1d;border:1px solid var(--accBorder);color:#fff;border-radius:12px;padding:13px 20px;font-size:15px;font-weight:600;z-index:90;opacity:0;pointer-events:none;transition:all .25s ease;max-width:min(92vw,560px);text-align:center;box-shadow:0 16px 40px rgba(0,0,0,.6);line-height:1.55}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.toast.err{border-color:#7a1f1f}
+footer{border-top:1px solid #1c1c1c;margin-top:44px;position:relative;z-index:1}
+.fbar{max-width:1030px;margin:0 auto;padding:19px 16px 26px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:13.5px;color:var(--muted)}
+.fbar .fl b{color:#fff}.fbar .fl .gold{color:var(--accText);font-weight:700}
+.hidden{display:none!important}
+.summarylogo{width:170px;height:170px;object-fit:cover;border-radius:16px;display:block;margin:6px auto 14px;background:#0b0b0b}
+.sumplayers{display:grid;grid-template-columns:repeat(4,1fr);gap:13px;margin-top:18px}
+.sumplayer{background:var(--card2);border:1px solid #2a2a2a;border-radius:13px;padding:12px;text-align:center}
+.sumplayer img{width:100%;aspect-ratio:620/760;object-fit:cover;border-radius:10px;display:block;background:#0b0b0b}
+.sumplayer .su{font-size:13px;margin-top:9px;word-break:break-all;line-height:1.55}
+.sumplayer .sr{color:var(--accText);font-weight:700;font-size:13px}
+@media(max-width:900px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:680px){
+  .grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  h1{font-size:28px}.landhero h1{font-size:36px}
+  .card{padding:19px 16px}.hero{padding:23px 18px}
+  .slotlogo,.slotempty{width:96px;height:96px}
+  .playergrid{grid-template-columns:126px 1fr;gap:14px}
+  .sumplayers{grid-template-columns:repeat(2,1fr)}
+  .wordmark{font-size:18px}.brandsub{letter-spacing:2.4px}
+  .pillbadge{font-size:12.5px;padding:5px 11px}
+  .fbar{justify-content:center;text-align:center}
+}
+@media(max-width:430px){
+  .grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+  .slot{padding:14px 11px}
+  .linkrow input{font-size:10.5px}
+  .mini{padding:8px 8px;font-size:12.5px}
+  .nametag{grid-template-columns:1fr}
+  .playergrid{grid-template-columns:112px 1fr;gap:12px}
+  .landbtns .btn,.landbtns .btn2{min-width:0;flex:1}
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="hbar">
+    <a class="brand" href="./" aria-label="MEX TANIM ESPORTS Logo Drop">
+      <span class="tile" aria-hidden="true"><svg viewBox="0 0 64 64"><rect width="64" height="64" rx="13" fill="#0b0b0b"/><path d="M11 47V17l13 17 8-11 8 11 13-17v30h-9.5V33L32 47.5 20.5 33v14z" fill="#ff2a2a"/></svg></span>
+      <span>
+        <span class="wordmark"><span class="w1">MEX TANIM</span> <span class="w2">ESPORTS</span></span>
+        <span class="brandsub" style="display:block">LOGO DROP · PRODUCTION</span>
+      </span>
+    </a>
+    <span class="pillbadge"><span class="dot"></span><span id="headBadge">Logo Drop</span></span>
+  </div>
+</header>
+<main><div class="wrap" id="app"></div></main>
+<footer>
+  <div class="fbar">
+    <span class="fl">© <b>MEX TANIM ESPORTS</b> · <span class="gold">Logo Drop</span></span>
+    <span>Live Production টিমদের জন্য · v2026-12-30</span>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status"></div>
+<div id="modalRoot"></div>
+<input type="file" id="filePick" accept="image/png,image/jpeg,image/webp,image/*" class="hidden">
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script>
+"use strict";
+/* MEX TANIM ESPORTS — Logo Drop (red theme)
+   Shared backend: Firebase project mex-tanim-esports-accounting
+   (Auth email/password + Firestore). See master prompt for the
+   one-time console setup: enable Email/Password sign-in and paste
+   the logodrop Firestore rules. */
+var FIREBASE_CONFIG={
+  apiKey:"AIzaSyD7hlAWLPusdFDGYMSCQhfqaW0_zALcmR0",
+  authDomain:"mex-tanim-esports-accounting.firebaseapp.com",
+  projectId:"mex-tanim-esports-accounting",
+  storageBucket:"mex-tanim-esports-accounting.firebasestorage.app",
+  messagingSenderId:"405996261524",
+  appId:"1:405996261524:web:aaf89929f83143377d6481"
+};
+firebase.initializeApp(FIREBASE_CONFIG);
+var auth=firebase.auth(), db=firebase.firestore();
+try{db.settings({experimentalAutoDetectLongPolling:true});}catch(e){}
+
+/* ===== helpers ===== */
+var BN="০১২৩৪৫৬৭৮৯";
+function bn(n){return String(n).replace(/[0-9]/g,function(d){return BN[+d];});}
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c];});}
+function $(s,r){return (r||document).querySelector(s);}
+function $$(s,r){return Array.prototype.slice.call((r||document).querySelectorAll(s));}
+var app=$("#app"), toastTimer=null;
+function toast(msg,err){var t=$("#toast");t.textContent=msg;t.className="toast show"+(err?" err":"");clearTimeout(toastTimer);toastTimer=setTimeout(function(){t.className="toast";},3600);}
+function setBadge(t){$("#headBadge").textContent=t;}
+function setTheme(name){if(name&&name!=="red")document.documentElement.setAttribute("data-theme",name);else document.documentElement.removeAttribute("data-theme");}
+function loading(){app.innerHTML='<div class="skel"><div class="skelbar"></div><div class="skelbar" style="max-width:280px"></div>লোড হচ্ছে…</div>';}
+function baseUrl(){return location.origin+location.pathname;}
+function boardUrl(code){return baseUrl()+"?s="+code;}
+function slotUrl(code,n){return baseUrl()+"?s="+code+"&slot="+n;}
+function photoUrl(code,n){return baseUrl()+"?s="+code+"&photo="+n;}
+function copyText(txt,okMsg){
+  function done(){toast(okMsg||"📋 কপি হয়েছে ✓");}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(txt).then(done,function(){fallback();});}
+  else fallback();
+  function fallback(){var ta=document.createElement("textarea");ta.value=txt;ta.style.position="fixed";ta.style.opacity="0";document.body.appendChild(ta);ta.select();try{document.execCommand("copy");done();}catch(e){toast("কপি হয়নি — লেখাটা চেপে ধরে নিজে কপি করুন",true);}ta.remove();}
+}
+function fmtDate(d){if(!d)return"—";var p=String(d).split("-");if(p.length!==3)return d;return p[2]+"/"+p[1]+"/"+p[0];}
+function fmtTime(t){if(!t)return"—";var p=String(t).split(":");var h=+p[0],m=p[1]||"00";var ap=h>=12?"PM":"AM";var h12=h%12;if(h12===0)h12=12;return h12+":"+m+" "+ap;}
+function genCode(){var chars="ABCDEFGHJKLMNPQRSTUVWXYZ23456789",c="";for(var i=0;i<6;i++)c+=chars[Math.floor(Math.random()*chars.length)];return c;}
+var COLOURS=[["gold","Gold","#ffc400"],["red","Red","#ff2a2a"],["blue","Blue","#2a7fff"],["green","Green","#22c55e"],["purple","Purple","#a855f7"],["orange","Orange","#ff7a1a"]];
+var ROLES=["Supporter","Rusher","Bomber","Sniper"];
+
+/* ===== image processing: centre-crop canvas, size-guarded ===== */
+function processImage(file,w,h,keepPng){
+  return new Promise(function(resolve,reject){
+    if(!file||!/^image\//.test(file.type||"")){reject(new Error("ছবির ফাইল দিন — PNG/JPG হলে ভালো"));return;}
+    if(file.size>25*1024*1024){reject(new Error("ফাইলটা অনেক বড় — ছোট ছবি দিন"));return;}
+    var url=URL.createObjectURL(file),img=new Image();
+    img.onload=function(){
+      URL.revokeObjectURL(url);
+      var scale=Math.max(w/img.naturalWidth,h/img.naturalHeight);
+      var sw=w/scale,sh=h/scale,sx=(img.naturalWidth-sw)/2,sy=(img.naturalHeight-sh)/2;
+      var cv=document.createElement("canvas");cv.width=w;cv.height=h;
+      var ctx=cv.getContext("2d");
+      if(!keepPng){ctx.fillStyle="#111";ctx.fillRect(0,0,w,h);}
+      ctx.drawImage(img,sx,sy,sw,sh,0,0,w,h);
+      var out=null;
+      if(keepPng){out=cv.toDataURL("image/png");if(out.length>420000)out=null;}
+      if(!out){
+        var qs=[0.86,0.78,0.68,0.58,0.48];
+        for(var i=0;i<qs.length;i++){out=cv.toDataURL("image/webp",qs[i]);if(out.indexOf("data:image/webp")!==0)out=cv.toDataURL("image/jpeg",qs[i]);if(out.length<=300000)break;}
+      }
+      resolve(out);
+    };
+    img.onerror=function(){URL.revokeObjectURL(url);reject(new Error("ছবিটা পড়া যায়নি — অন্য ছবি দিন"));};
+    img.src=url;
+  });
+}
+/* one shared hidden file input; target = {w,h,keepPng,onDone} */
+var pickTarget=null;
+$("#filePick").addEventListener("change",function(e){
+  var f=e.target.files&&e.target.files[0];e.target.value="";
+  if(!f||!pickTarget)return;
+  var t=pickTarget;pickTarget=null;
+  processImage(f,t.w,t.h,t.keepPng).then(t.onDone,function(err){toast(err.message,true);});
+});
+function pickImage(w,h,keepPng,onDone){pickTarget={w:w,h:h,keepPng:keepPng,onDone:onDone};$("#filePick").click();}
+function bindUpload(el,w,h,keepPng,onDone){
+  if(!el)return;
+  el.addEventListener("click",function(){pickImage(w,h,keepPng,onDone);});
+  ["dragenter","dragover"].forEach(function(ev){el.addEventListener(ev,function(e){e.preventDefault();el.classList.add("drag");});});
+  ["dragleave","drop"].forEach(function(ev){el.addEventListener(ev,function(e){e.preventDefault();el.classList.remove("drag");});});
+  el.addEventListener("drop",function(e){var f=e.dataTransfer&&e.dataTransfer.files&&e.dataTransfer.files[0];if(f)processImage(f,w,h,keepPng).then(onDone,function(err){toast(err.message,true);});});
+}
+function pasteImage(w,h,keepPng,onDone){
+  if(navigator.clipboard&&navigator.clipboard.read){
+    navigator.clipboard.read().then(function(items){
+      for(var i=0;i<items.length;i++){
+        var types=items[i].types||[];
+        for(var j=0;j<types.length;j++){
+          if(types[j].indexOf("image/")===0){
+            items[i].getType(types[j]).then(function(blob){
+              var f=new File([blob],"paste.png",{type:blob.type});
+              processImage(f,w,h,keepPng).then(onDone,function(err){toast(err.message,true);});
+            });
+            return;
+          }
+        }
+      }
+      toast("Clipboard-এ ছবি পাওয়া যায়নি — আগে লোগোটা Copy করুন",true);
+    },function(){toast("Paste-এর অনুমতি পাওয়া যায়নি — লোগোতে চাপ দিয়ে সিলেক্ট করুন",true);});
+  }else{
+    toast("এই ব্রাউজারে Paste বাটন চলবে না — লোগোতে চাপ দিয়ে সিলেক্ট করুন",true);
+  }
+}
+document.addEventListener("paste",function(e){
+  var zone=document.querySelector("[data-pastezone]");
+  if(!zone)return;
+  var items=(e.clipboardData&&e.clipboardData.items)||[];
+  for(var i=0;i<items.length;i++){
+    if(items[i].type&&items[i].type.indexOf("image/")===0){
+      var f=items[i].getAsFile();
+      if(f&&window.__pasteHandler){e.preventDefault();window.__pasteHandler(f);}
+      return;
+    }
+  }
+});
+
+/* ===== Firestore access ===== */
+function sessRef(code){return db.collection("logodrop_sessions").doc(code);}
+function slotRef(code,n){return sessRef(code).collection("slots").doc(String(n));}
+function friendlyErr(e){
+  var m=String((e&&e.code)||"")+" "+String((e&&e.message)||e||"");
+  if(/permission-denied|PERMISSION_DENIED/.test(m))return "সার্ভারে সেভের অনুমতি এখনো চালু হয়নি — একটু পরে আবার চেষ্টা করুন";
+  if(/operation-not-allowed|OPERATION_NOT_ALLOWED|PASSWORD_LOGIN_DISABLED/.test(m))return "ইমেইল/পাসওয়ার্ড লগইন এখনো চালু হয়নি — একটু পরে আবার চেষ্টা করুন";
+  if(/email-already-in-use/.test(m))return "এই ইমেইল দিয়ে আগেই Account খোলা আছে — লগইন করুন";
+  if(/invalid-email/.test(m))return "সঠিক ইমেইল দিন";
+  if(/weak-password/.test(m))return "পাসওয়ার্ড কমপক্ষে ৬ অক্ষর দিন";
+  if(/user-not-found|wrong-password|invalid-credential|INVALID_LOGIN/.test(m))return "ইমেইল বা পাসওয়ার্ড ভুল হয়েছে";
+  if(/network|unavailable|offline/i.test(m))return "ইন্টারনেট সংযোগ পাওয়া যাচ্ছে না — আবার চেষ্টা করুন";
+  return "কিছু একটা সমস্যা হয়েছে — আবার চেষ্টা করুন";
+}
+function loadSession(code){
+  return sessRef(code).get().then(function(doc){
+    if(!doc.exists)return null;
+    var s=doc.data();s.code=code;
+    return sessRef(code).collection("slots").get().then(function(snap){
+      s.slots={};
+      snap.forEach(function(d){s.slots[+d.id]=d.data();});
+      return s;
+    });
+  });
+}
+function slotState(sess,n){
+  var sl=sess.slots[n];
+  if(sl&&sl.filled)return "filled";
+  var total=sess.totalSlots||12;
+  for(var i=1;i<=total;i++){var x=sess.slots[i];if(!(x&&x.filled)){return i===n?"open":"locked";}}
+  return "locked";
+}
+function openSlotNo(sess){
+  var total=sess.totalSlots||12;
+  for(var i=1;i<=total;i++){var x=sess.slots[i];if(!(x&&x.filled))return i;}
+  return null;
+}
+function filledCount(sess){
+  var total=sess.totalSlots||12,c=0;
+  for(var i=1;i<=total;i++){var x=sess.slots[i];if(x&&x.filled)c++;}
+  return c;
+}
+function photoCount(sl){
+  if(!sl||!sl.players)return 0;
+  return sl.players.filter(function(p){return p&&p.photo&&p.uid&&p.role;}).length;
+}
+function sessionPills(sess){
+  var bits="🗓️ "+fmtDate(sess.date)+" · "+fmtTime(sess.time);
+  if(sess.caster)bits+=" · 🎙️ "+esc(sess.caster);
+  return bits;
+}
+function orgLine(sess){
+  var img=sess.orgLogo?'<img src="'+sess.orgLogo+'" alt="Org লোগো">':"";
+  return '<div class="orgline">'+img+'<span>অর্গানাইজেশন: <b>'+esc(sess.orgName||"MEX TANIM ESPORTS")+'</b></span></div>';
+}
+
+/* ===== landing / auth ===== */
+function viewLanding(){
+  setBadge("Logo Drop");setTheme("red");
+  app.innerHTML=
+  '<section class="hero landhero">'+
+    '<div class="eyebrow">MEX TANIM ESPORTS · Production</div>'+
+    '<h1>Logo Drop</h1>'+
+    '<p class="sub">একটা সেশন তৈরি করুন, শেয়ার করার লিংক পান — আর সব টিমের লোগো এক জায়গায় জমা নিন। টিমদের কোনো লগইন লাগবে না, নিজের স্লটের লিংকেই সব বসাতে পারবে।</p>'+
+    '<ul class="features">'+
+      '<li><span>🔗</span><span>প্রতি স্লটের আলাদা Logo Link — টিম নিজেই লোগো, নাম আর ট্যাগ বসাবে, ভুল হলে নিজেই Edit করবে</span></li>'+
+      '<li><span>📸</span><span>Player Photo Link-এ ৪ জন প্লেয়ারের ছবি, Free Fire UID আর Role — ছবি auto 620×760 PNG হয়ে UID নামে সেভ হবে</span></li>'+
+      '<li><span>📋</span><span>Slot List এক ক্লিকে কপি, WhatsApp-এ পাঠানো আর Reminder — পোস্ট করার মতো তৈরি লিস্ট</span></li>'+
+      '<li><span>🎨</span><span>নিজেদের Branding — org লোগো আর পেজের রঙ বেছে নিলে পুরো পেজটাই আপনাদের মতো সেজে যাবে</span></li>'+
+      '<li><span>🔒</span><span>স্লট একটার পর একটা খুলবে — আগের স্লট ভরলেই পরেরটা unlock, কোনো হুড়োহুড়ি নেই</span></li>'+
+    '</ul>'+
+    '<div class="landbtns"><button class="btn" id="goLogin">Org Login</button><button class="btn2" id="goSignup">Account খোলো</button></div>'+
+  '</section>';
+  $("#goLogin").onclick=viewLogin;
+  $("#goSignup").onclick=viewSignup;
+}
+function authShell(title,inner){
+  setBadge("Logo Drop");setTheme("red");
+  app.innerHTML='<div class="narrow"><section class="card"><h2 class="center">'+title+'</h2>'+inner+'</section></div>';
+}
+function viewLogin(){
+  authShell("🔐 Org Login",
+    '<label class="flabel">ইমেইল <span class="req">*</span></label>'+
+    '<input class="finput" id="liEmail" type="email" placeholder="লগইনের ইমেইল" autocomplete="email">'+
+    '<label class="flabel">পাসওয়ার্ড <span class="req">*</span></label>'+
+    '<input class="finput" id="liPass" type="password" placeholder="পাসওয়ার্ড" autocomplete="current-password">'+
+    '<div class="submitwrap"><button class="btn full" id="liBtn">লগইন করো</button></div>'+
+    '<p class="authswitch">Account নেই? <button id="liSignup">Account খোলো</button></p>'+
+    '<p class="authswitch"><button id="liHome">← হোমে ফিরো</button></p>');
+  $("#liSignup").onclick=viewSignup;
+  $("#liHome").onclick=viewLanding;
+  function go(){
+    var email=$("#liEmail").value.trim(),pass=$("#liPass").value;
+    if(!email||!pass){toast("ইমেইল আর পাসওয়ার্ড দিন",true);return;}
+    var b=$("#liBtn");b.disabled=true;b.textContent="লগইন হচ্ছে…";
+    auth.signInWithEmailAndPassword(email,pass).then(function(){toast("লগইন হয়েছে ✓");viewDashboard();},
+      function(e){b.disabled=false;b.textContent="লগইন করো";toast(friendlyErr(e),true);});
+  }
+  $("#liBtn").onclick=go;
+  $("#liPass").addEventListener("keydown",function(e){if(e.key==="Enter")go();});
+}
+function viewSignup(){
+  authShell("📝 Org Account খোলো",
+    '<label class="flabel">Organization-এর নাম <span class="req">*</span></label>'+
+    '<input class="finput" id="suOrg" placeholder="যেমন: MEX TANIM ESPORTS" autocomplete="organization">'+
+    '<label class="flabel">Username (ইউনিক — এটা দিয়েই সবাই তোমাদের খুঁজে পাবে) <span class="req">*</span></label>'+
+    '<input class="finput" id="suUser" placeholder="যেমন: mextanim (ছোট হাতের, স্পেস ছাড়া)" autocomplete="username">'+
+    '<label class="flabel">ইমেইল <span class="req">*</span></label>'+
+    '<input class="finput" id="suEmail" type="email" placeholder="লগইনের ইমেইল" autocomplete="email">'+
+    '<label class="flabel">পাসওয়ার্ড <span class="req">*</span></label>'+
+    '<input class="finput" id="suPass" type="password" placeholder="কমপক্ষে ৬ অক্ষর" autocomplete="new-password">'+
+    '<div class="submitwrap"><button class="btn full" id="suBtn">Account তৈরি করো</button></div>'+
+    '<p class="authswitch">Account আছে? <button id="suLogin">লগইন করো</button></p>'+
+    '<p class="authswitch"><button id="suHome">← হোমে ফিরো</button></p>');
+  $("#suLogin").onclick=viewLogin;
+  $("#suHome").onclick=viewLanding;
+  $("#suBtn").onclick=function(){
+    var org=$("#suOrg").value.trim(),user=$("#suUser").value.trim().toLowerCase(),
+        email=$("#suEmail").value.trim(),pass=$("#suPass").value;
+    if(!org){toast("Organization-এর নাম দিন",true);return;}
+    if(!/^[a-z0-9_.-]{3,30}$/.test(user)){toast("Username ছোট হাতের অক্ষরে, স্পেস ছাড়া দিন (কমপক্ষে ৩ অক্ষর)",true);return;}
+    if(!email){toast("ইমেইল দিন",true);return;}
+    if(pass.length<6){toast("পাসওয়ার্ড কমপক্ষে ৬ অক্ষর দিন",true);return;}
+    var b=$("#suBtn");b.disabled=true;b.textContent="Account তৈরি হচ্ছে…";
+    db.collection("logodrop_usernames").doc(user).get().then(function(d){
+      if(d.exists)throw new Error("username-taken");
+      return auth.createUserWithEmailAndPassword(email,pass);
+    }).then(function(cred){
+      var uid=cred.user.uid;
+      var batch=db.batch();
+      batch.set(db.collection("logodrop_orgs").doc(uid),{orgName:org,username:user,email:email,orgLogo:"",theme:"red",createdAt:Date.now()});
+      batch.set(db.collection("logodrop_usernames").doc(user),{uid:uid,createdAt:Date.now()});
+      return batch.commit();
+    }).then(function(){toast("Account তৈরি হয়েছে ✓");viewDashboard();},
+      function(e){
+        b.disabled=false;b.textContent="Account তৈরি করো";
+        if(String(e&&e.message)==="username-taken")toast("এই Username আগেই নেওয়া আছে — অন্য একটা দিন",true);
+        else toast(friendlyErr(e),true);
+      });
+  };
+}
+
+/* ===== org dashboard ===== */
+function viewDashboard(){
+  setBadge("Logo Drop");setTheme("red");
+  var user=auth.currentUser;
+  if(!user){viewLogin();return;}
+  loading();
+  db.collection("logodrop_orgs").doc(user.uid).get().then(function(doc){
+    var org=doc.exists?doc.data():{orgName:"MEX TANIM ESPORTS",username:"",theme:"red",orgLogo:""};
+    setTheme(org.theme||"red");
+    return db.collection("logodrop_sessions").where("orgUid","==",user.uid).get().then(function(snap){
+      var sessions=[];
+      snap.forEach(function(d){var s=d.data();s.code=d.id;sessions.push(s);});
+      sessions.sort(function(a,b){return (b.createdAt||0)-(a.createdAt||0);});
+      renderDashboard(user,org,sessions);
+    });
+  },function(e){toast(friendlyErr(e),true);viewLanding();});
+}
+function renderDashboard(user,org,sessions){
+  var today=new Date(),iso=today.getFullYear()+"-"+String(today.getMonth()+1).padStart(2,"0")+"-"+String(today.getDate()).padStart(2,"0");
+  var list=sessions.length?sessions.map(function(s){
+    return '<div class="sessrow"><div class="grow"><div class="st">'+esc(s.title)+'</div>'+
+      '<div class="sm">🗓️ '+fmtDate(s.date)+' · '+fmtTime(s.time)+(s.caster?' · 🎙️ '+esc(s.caster):'')+' · 🎮 মোট স্লট: '+bn(s.totalSlots||12)+'</div>'+
+      '<div class="sm" style="word-break:break-all">'+esc(boardUrl(s.code))+'</div></div>'+
+      '<button class="mini" data-copy="'+esc(boardUrl(s.code))+'">📋 কপি</button>'+
+      '<a class="mini" href="?s='+s.code+'">খোলো →</a>'+
+      '<button class="mini danger" data-del="'+s.code+'">মুছো</button></div>';
+  }).join(""):'<p class="helper left">এখনো কোনো সেশন তৈরি হয়নি — নিচে প্রথম সেশনটা তৈরি করুন।</p>';
+  app.innerHTML=
+  '<section class="hero"><div class="eyebrow">Org Dashboard</div>'+
+    '<h1>'+esc(org.orgName)+'</h1>'+
+    '<div class="orgline">'+(org.orgLogo?'<img src="'+org.orgLogo+'" alt="Org লোগো">':'')+'<span>@'+esc(org.username||"")+'</span></div>'+
+    '<div class="btnrow"><button class="btn2" id="dashLogout">লগআউট</button></div>'+
+  '</section>'+
+  '<section class="card"><h2>➕ নতুন সেশন তৈরি করো</h2>'+
+    '<label class="flabel">সেশনের নাম <span class="req">*</span></label>'+
+    '<input class="finput" id="nsTitle" placeholder="যেমন: 3 PM">'+
+    '<div class="nametag"><div><label class="flabel">তারিখ <span class="req">*</span></label>'+
+    '<input class="finput" id="nsDate" type="date" value="'+iso+'"></div>'+
+    '<div><label class="flabel">সময় <span class="req">*</span></label>'+
+    '<input class="finput" id="nsTime" type="time" value="15:00"></div></div>'+
+    '<div class="nametag"><div><label class="flabel">Caster-এর নাম</label>'+
+    '<input class="finput" id="nsCaster" placeholder="যেমন: Yasin"></div>'+
+    '<div><label class="flabel">মোট স্লট</label>'+
+    '<input class="finput" id="nsSlots" type="number" min="2" max="48" value="12"></div></div>'+
+    '<div class="submitwrap"><button class="btn full" id="nsBtn">সেশন তৈরি করো ✓</button></div>'+
+    '<p class="helper">সেশন তৈরি হলেই শেয়ার করার বোর্ড লিংক পেয়ে যাবেন — ওই এক লিংকেই সব টিম নিজের স্লটে লোগো বসাবে।</p>'+
+  '</section>'+
+  '<section class="card section"><h2>🗂️ আমার সেশনগুলো</h2>'+list+'</section>';
+  $("#dashLogout").onclick=function(){auth.signOut().then(viewLanding);};
+  $$("[data-copy]").forEach(function(b){b.onclick=function(){copyText(b.getAttribute("data-copy"),"📋 বোর্ড লিংক কপি হয়েছে ✓");};});
+  $$("[data-del]").forEach(function(b){b.onclick=function(){
+    if(!confirm("এই সেশনটা মুছে ফেলবেন? সব স্লটের তথ্যও মুছে যাবে।"))return;
+    var code=b.getAttribute("data-del");
+    sessRef(code).collection("slots").get().then(function(snap){
+      var batch=db.batch();snap.forEach(function(d){batch.delete(d.ref);});batch.delete(sessRef(code));return batch.commit();
+    }).then(function(){toast("সেশন মুছে ফেলা হয়েছে");viewDashboard();},function(e){toast(friendlyErr(e),true);});
+  };});
+  $("#nsBtn").onclick=function(){
+    var title=$("#nsTitle").value.trim(),date=$("#nsDate").value,time=$("#nsTime").value,
+        caster=$("#nsCaster").value.trim(),slots=Math.max(2,Math.min(48,parseInt($("#nsSlots").value,10)||12));
+    if(!title){toast("সেশনের নাম দিন",true);return;}
+    if(!date||!time){toast("তারিখ আর সময় দিন",true);return;}
+    var b=$("#nsBtn");b.disabled=true;b.textContent="তৈরি হচ্ছে…";
+    function attempt(tries){
+      var code=genCode();
+      sessRef(code).get().then(function(d){
+        if(d.exists&&tries<8)return attempt(tries+1);
+        return sessRef(code).set({
+          orgUid:user.uid,orgName:org.orgName,username:org.username||"",
+          title:title,date:date,time:time,caster:caster,totalSlots:slots,
+          theme:org.theme||"red",orgLogo:org.orgLogo||"",createdAt:Date.now(),updatedAt:Date.now()
+        }).then(function(){
+          toast("সেশন তৈরি হয়েছে ✓");
+          location.href="?s="+code;
+        });
+      }).catch(function(e){b.disabled=false;b.textContent="সেশন তৈরি করো ✓";toast(friendlyErr(e),true);});
+    }
+    attempt(0);
+  };
+}
+
+/* ===== team logo form (shared: modal / logo page / photo page) =====
+   opts: {sess, slotNo, optional, idPrefix, onSave(data)} — data={logo,name,tag}
+   Returns HTML; call bindLogoForm(opts) after inserting. */
+var logoFormState={};
+function logoFormHTML(opts){
+  var p=opts.idPrefix, sl=opts.sess.slots[opts.slotNo]||{};
+  var label=opts.optional?"টিমের লোগো (ঐচ্ছিক — দিলে লোগো বোর্ডের এই স্লটেও বসে যাবে)":'টিমের লোগো <span class="req">*</span>';
+  return ''+
+  '<label class="flabel">'+label+'</label>'+
+  '<div class="uploadzone" id="'+p+'Zone" data-pastezone="1">'+
+    '<div class="uz1">🖼️ লোগো সিলেক্ট করতে এখানে চাপ দিন</div>'+
+    '<div class="uz2">PC হলে ফাইলটা drag করে এখানে ছেড়ে দিলেও হবে · PNG (transparent) হলে সবচেয়ে ভালো — JPG-ও চলবে</div>'+
+  '</div>'+
+  '<div class="pasterow"><div class="pastebox">📱 iPhone হলে: লোগোটা Copy করে এখানে চেপে ধরে Paste করো</div>'+
+  '<button type="button" class="btn2" id="'+p+'Paste">📋 Paste করো</button></div>'+
+  '<div id="'+p+'PreviewWrap">'+(sl.logo?'<img class="previewlogo" id="'+p+'Preview" src="'+sl.logo+'" alt="লোগো প্রিভিউ">':"")+'</div>'+
+  (sl.logo?'<p class="helper">'+(opts.optional?"এই স্লটে আগের লোগোটা বোর্ডে বসে আছে — নতুন লোগো দিলে সেটা বদলে যাবে, না দিলে আগেরটাই থাকবে (নাম/ট্যাগ বদলালে বোর্ডেও বদলে যাবে)।":"আগের লোগোটা বসে আছে — নতুন লোগো না দিলে আগেরটাই থাকবে।")+'</p>':"")+
+  (opts.modal?'<p class="helper">লোগো auto 512×512 সাইজে সাজিয়ে দেওয়া হবে।</p>':"")+
+  '<div class="nametag"><div><label class="flabel">টিমের নাম <span class="req">*</span></label>'+
+  '<input class="finput" id="'+p+'Name" placeholder="যেমন: NovaX Esports" maxlength="60" value="'+esc(sl.teamName||"")+'"></div>'+
+  '<div><label class="flabel">টিম ট্যাগ <span class="req">*</span></label>'+
+  '<input class="finput" id="'+p+'Tag" placeholder="যেমন: NVX" maxlength="12" value="'+esc(sl.tag||"")+'"></div></div>';
+}
+function bindLogoForm(opts){
+  var p=opts.idPrefix, sl=opts.sess.slots[opts.slotNo]||{};
+  logoFormState[p]={logo:sl.logo||""};
+  function setLogo(dataUrl){
+    logoFormState[p].logo=dataUrl;
+    $("#"+p+"PreviewWrap").innerHTML='<img class="previewlogo" id="'+p+'Preview" src="'+dataUrl+'" alt="লোগো প্রিভিউ">';
+    toast("লোগো বসেছে ✓");
+  }
+  bindUpload($("#"+p+"Zone"),512,512,true,setLogo);
+  $("#"+p+"Paste").onclick=function(){pasteImage(512,512,true,setLogo);};
+  window.__pasteHandler=function(f){processImage(f,512,512,true).then(setLogo,function(e){toast(e.message,true);});};
+}
+function readLogoForm(opts){
+  var p=opts.idPrefix;
+  return {
+    logo:logoFormState[p]?logoFormState[p].logo:"",
+    teamName:$("#"+p+"Name").value.trim(),
+    tag:$("#"+p+"Tag").value.trim().toUpperCase()
+  };
+}
+function saveSlotLogo(sess,slotNo,data){
+  var ref=slotRef(sess.code,slotNo);
+  return ref.get().then(function(doc){
+    var cur=doc.exists?doc.data():{};
+    var next={
+      teamName:data.teamName,tag:data.tag,logo:data.logo||cur.logo||"",
+      filled:true,players:cur.players||[],updatedAt:Date.now()
+    };
+    return ref.set(next).then(function(){return next;});
+  });
+}
+
+/* ===== session board ===== */
+function viewBoard(code){
+  setBadge("সেশন লাইভ");loading();
+  loadSession(code).then(function(sess){
+    if(!sess){notFound();return;}
+    setTheme(sess.theme||"red");
+    renderBoard(sess);
+    /* live refresh while board is open */
+    var unsub=sessRef(code).collection("slots").onSnapshot(function(snap){
+      if(!document.getElementById("slotGrid")){unsub();return;}
+      var changed=false;
+      snap.forEach(function(d){var old=JSON.stringify(sess.slots[+d.id]||null);if(old!==JSON.stringify(d.data())){sess.slots[+d.id]=d.data();changed=true;}});
+      if(changed&&!document.querySelector(".modalback"))renderBoard(sess,true);
+    },function(){});
+  },function(e){toast(friendlyErr(e),true);notFound();});
+}
+function notFound(){
+  setBadge("Logo Drop");setTheme("red");
+  app.innerHTML='<section class="card center" style="padding:48px 24px"><h2>সেশন পাওয়া যায়নি</h2>'+
+  '<p class="helper">লিংকটা ঠিক আছে কিনা দেখুন — অর্গানাইজেশনের দেওয়া বোর্ড লিংকটাই খুলুন।</p>'+
+  '<div class="landbtns"><a class="btn" href="./">হোমে যাও</a></div></section>';
+}
+function slotListText(sess){
+  var total=sess.totalSlots||12,lines=[],count=0;
+  for(var i=1;i<=total;i++){
+    var sl=sess.slots[i];
+    if(sl&&sl.filled){count++;lines.push("Slot "+i+" — "+sl.teamName+" ["+sl.tag+"]");}
+  }
+  return "🏆 "+sess.title+" — SLOT LIST 🏆\n🏢 "+(sess.orgName||"MEX TANIM ESPORTS")+"\n"+
+    (lines.length?lines.join("\n"):"এখনো কোনো টিম জমা দেয়নি")+
+    "\n✅ মোট টিম: "+count+"/"+total;
+}
+function reminderText(sess){
+  var total=sess.totalSlots||12,left=[];
+  for(var i=1;i<=total;i++){var sl=sess.slots[i];if(!(sl&&sl.filled))left.push(i);}
+  return "⏰ Reminder — "+sess.title+" ("+(sess.orgName||"MEX TANIM ESPORTS")+")\n"+
+    "যেসব টিম এখনো লোগো জমা দাওনি, তাড়াতাড়ি নিজের স্লটে লোগো, টিমের নাম আর ট্যাগ বসাও। "+
+    "Player Photo লিংকে ৪ জন প্লেয়ারের ছবি, UID আর Role-ও জমা দাও।\n"+
+    (left.length?"বাকি স্লট: "+left.join(", ")+"\n":"")+
+    "বোর্ড লিংক: "+boardUrl(sess.code);
+}
+function renderBoard(sess,keepScroll){
+  var y=window.scrollY;
+  var total=sess.totalSlots||12,filled=filledCount(sess),openNo=openSlotNo(sess);
+  var cards="";
+  for(var n=1;n<=total;n++){
+    var sl=sess.slots[n]||{},state=slotState(sess,n),pc=photoCount(sl);
+    var label="SLOT "+bn(n)+(state==="open"?" — খালি":state==="locked"?" — লক":"");
+    var logoHtml;
+    if(sl.logo)logoHtml='<img class="slotlogo" src="'+sl.logo+'" alt="'+esc(sl.teamName||"টিম লোগো")+'">';
+    else if(state==="locked")logoHtml='<div class="slotempty"><span><span class="lockic">🔒</span><br>লক আছে</span></div>';
+    else logoHtml='<div class="slotempty">এখনো লোগো বসানো হয়নি</div>';
+    var statusHtml;
+    if(state==="filled")statusHtml='<span class="ok">ভরা হয়েছে ✓</span>';
+    else if(state==="open")statusHtml='খালি স্লট<span class="lockmsg" style="color:var(--green)">খোলা আছে</span>';
+    else statusHtml='🔒 লক আছে<span class="lockmsg">লক স্লট</span><span class="lockmsg">লোগো জমা: আগে Slot '+bn(openNo||n-1)+' ভরলে খুলবে</span>';
+    var actionHtml="";
+    if(state==="filled")actionHtml='<button class="btn" data-edit="'+n+'">✏️ Edit করো</button>';
+    else if(state==="open")actionHtml='<button class="btn" data-edit="'+n+'">Logo বসাও</button>';
+    var badgeHtml="";
+    if(pc===4)badgeHtml='<span class="badge">✓ ৪/৪ জমা হয়েছে</span>';
+    else if(pc>0)badgeHtml='<span class="badge part">📸 '+bn(pc)+'/৪ জমা হয়েছে</span>';
+    else if(state!=="filled")badgeHtml='<p class="photonote">✅ ছবির লিংক এখনই কপি করে টিমকে দেওয়া যাবে — আগের স্লট ভরার অপেক্ষা লাগবে না</p>';
+    cards+='<article class="slot">'+
+      '<div class="slotlabel">'+label+'</div>'+logoHtml+
+      '<div class="teamname">'+esc(sl.teamName||"")+'</div>'+
+      (sl.tag?'<span class="tagpill">'+esc(sl.tag)+'</span>':"")+
+      '<div class="status">'+statusHtml+'</div>'+actionHtml+
+      '<div class="linkbox"><div class="linklabel">📸 Player Photo Link (Slot '+bn(n)+')</div>'+
+        '<div class="linkrow"><input readonly value="'+esc(photoUrl(sess.code,n))+'" onclick="this.select()">'+
+        '<button class="mini" data-copy="'+esc(photoUrl(sess.code,n))+'">📋 কপি</button>'+
+        '<a class="mini" href="?s='+sess.code+'&photo='+n+'">খোলো →</a></div>'+badgeHtml+'</div>'+
+      '<div class="linkbox"><div class="linklabel">🔗 Logo Link (Slot '+bn(n)+')</div>'+
+        '<div class="linkrow"><input readonly value="'+esc(slotUrl(sess.code,n))+'" onclick="this.select()">'+
+        '<button class="mini" data-copy="'+esc(slotUrl(sess.code,n))+'">📋 কপি</button>'+
+        '<a class="mini" href="?s='+sess.code+'&slot='+n+'">খোলো →</a></div></div>'+
+    '</article>';
+  }
+  var colourBtns=COLOURS.map(function(c){
+    var sel=(sess.theme||"red")===c[0]?" sel":"";
+    return '<button class="colourbtn'+sel+'" data-colour="'+c[0]+'"><i style="background:'+c[2]+'"></i>'+c[1]+'</button>';
+  }).join("");
+  app.innerHTML=
+  '<section class="hero"><div class="eyebrow">Team Logo Submission</div>'+
+    '<h1>'+esc(sess.title)+'</h1>'+orgLine(sess)+
+    '<div class="pills"><span class="pill">'+sessionPills(sess)+'</span>'+
+    '<span class="pill">🎮 মোট স্লট: '+bn(total)+'</span></div>'+
+    '<div class="progressrow"><span>লোগো জমা পড়েছে</span><span class="cnt">'+bn(filled)+' / '+bn(total)+' টি</span></div>'+
+    '<div class="pbar"><i style="width:'+Math.round(filled/total*100)+'%"></i></div>'+
+    '<p class="instruction">👉 নিজের <b>স্লট নম্বরে</b> গিয়ে <b>Logo বসাও</b> বাটনে চাপ দিন — টিমের লোগো, টিমের নাম আর টিম ট্যাগ বসালেই হয়ে যাবে। ভুল হলে <b>✏️ Edit করো</b> বাটনে নিজেই নাম, ট্যাগ আর লোগো বদলে নিতে পারবে।</p>'+
+  '</section>'+
+  '<div class="grid" id="slotGrid">'+cards+'</div>'+
+  '<section class="card section"><h2>📋 Slot List — কোন টিম কোন স্লটে (এই লিস্টটা কপি করে যেকোনো জায়গায় পোস্ট করতে পারবেন):</h2>'+
+    '<div class="btnrow"><button class="btn2" id="copyList">📋 এক ক্লিকে কপি করুন</button>'+
+    '<button class="btn2" id="waList">📲 WhatsApp-এ পাঠাও</button>'+
+    '<button class="btn2" id="copyReminder">⏰ Reminder কপি</button></div>'+
+    '<div class="slotlist" id="slotListBox">'+esc(slotListText(sess))+'</div>'+
+  '</section>'+
+  '<section class="card section"><h2>🎨 তোমাদের Branding — এই পেজটা তোমাদের নিজের মতো সাজাও:</h2>'+
+    '<p class="sub">নিজেদের org-এর লোগো বসাও (উপরে org নামের পাশে দেখাবে) আর পেজের রঙ বেছে নাও — পুরো পেজটাই তোমাদের branding-এ বদলে যাবে।</p>'+
+    '<div class="btnrow"><button class="btn2" id="orgLogoBtn">🖼️ Org লোগো বসাও</button></div>'+
+    '<div class="colours"><span style="font-weight:700">রঙ:</span>'+colourBtns+'</div>'+
+  '</section>';
+  if(keepScroll)window.scrollTo(0,y);
+  $$("[data-copy]").forEach(function(b){b.onclick=function(){copyText(b.getAttribute("data-copy"));};});
+  $$("[data-edit]").forEach(function(b){b.onclick=function(){openLogoModal(sess,+b.getAttribute("data-edit"));};});
+  $("#copyList").onclick=function(){copyText(slotListText(sess),"📋 Slot List কপি হয়েছে ✓");};
+  $("#waList").onclick=function(){window.open("https://wa.me/?text="+encodeURIComponent(slotListText(sess)),"_blank");};
+  $("#copyReminder").onclick=function(){copyText(reminderText(sess),"⏰ Reminder কপি হয়েছে ✓");};
+  $("#orgLogoBtn").onclick=function(){
+    pickImage(512,512,true,function(dataUrl){
+      sessRef(sess.code).update({orgLogo:dataUrl,updatedAt:Date.now()}).then(function(){
+        sess.orgLogo=dataUrl;toast("Org লোগো বসেছে ✓");renderBoard(sess,true);
+      },function(e){toast(friendlyErr(e),true);});
+    });
+  };
+  $$("[data-colour]").forEach(function(b){b.onclick=function(){
+    var c=b.getAttribute("data-colour");
+    sessRef(sess.code).update({theme:c,updatedAt:Date.now()}).then(function(){
+      sess.theme=c;setTheme(c);toast("রঙ বদলে গেছে ✓");renderBoard(sess,true);
+    },function(e){toast(friendlyErr(e),true);});
+  };});
+}
+function openLogoModal(sess,slotNo){
+  var sl=sess.slots[slotNo]||{},isEdit=!!sl.filled;
+  var opts={sess:sess,slotNo:slotNo,optional:false,idPrefix:"m",modal:true};
+  $("#modalRoot").innerHTML=
+  '<div class="modalback" id="modalBack"><div class="modal" role="dialog" aria-modal="true">'+
+    '<button class="x" id="modalX" aria-label="বন্ধ করো">✕</button>'+
+    '<h2>'+(isEdit?"Slot "+bn(slotNo)+" — Edit করো":"Slot "+bn(slotNo)+"-এ লোগো বসাও")+'</h2>'+
+    logoFormHTML(opts)+
+    '<div class="warnbox">⚠️ সেভ করলেই এই স্লটটা ভরা হয়ে যাবে'+(isEdit?"":" আর পরের স্লটটা খুলে যাবে")+'। পরে এই বোর্ড থেকেই Edit করে বদলাতে পারবে।</div>'+
+    '<div class="submitwrap"><button class="btn full" id="mSave">'+(isEdit?"আপডেট করো ✓":"সেভ করো ✓")+'</button></div>'+
+  '</div></div>';
+  bindLogoForm(opts);
+  function close(){$("#modalRoot").innerHTML="";window.__pasteHandler=null;}
+  $("#modalX").onclick=close;
+  $("#modalBack").addEventListener("click",function(e){if(e.target.id==="modalBack")close();});
+  $("#mSave").onclick=function(){
+    var data=readLogoForm(opts);
+    if(!data.logo){toast("টিমের লোগো দিন",true);return;}
+    if(!data.teamName){toast("টিমের নাম দিন",true);return;}
+    if(!data.tag){toast("টিম ট্যাগ দিন",true);return;}
+    var b=$("#mSave");b.disabled=true;b.textContent="সেভ হচ্ছে…";
+    saveSlotLogo(sess,slotNo,data).then(function(next){
+      sess.slots[slotNo]=next;close();
+      toast(isEdit?"আপডেট হয়েছে ✓":"সেভ হয়েছে ✓ Slot "+bn(slotNo)+" ভরা হয়েছে");
+      renderBoard(sess,true);
+    },function(e){b.disabled=false;b.textContent=isEdit?"আপডেট করো ✓":"সেভ করো ✓";toast(friendlyErr(e),true);});
+  };
+}
+
+/* ===== standalone logo page (?s=CODE&slot=N) ===== */
+function pageHero(sess,eyebrow,title,slotNo,instruction){
+  return '<section class="hero"><div class="eyebrow">'+eyebrow+'</div>'+
+    '<h1>'+title+'</h1>'+
+    '<div class="orgline"><span>সেশন: <b>'+esc(sess.title)+'</b> · অর্গানাইজেশন: <b>'+esc(sess.orgName||"MEX TANIM ESPORTS")+'</b></span></div>'+
+    '<div class="pills"><span class="pill">🎮 Slot '+bn(slotNo)+'</span>'+
+    '<span class="pill">'+sessionPills(sess)+'</span></div>'+
+    '<p class="instruction">'+instruction+'</p></section>';
+}
+function viewSlotPage(code,slotNo){
+  setBadge("Team Logo");loading();
+  loadSession(code).then(function(sess){
+    if(!sess||slotNo<1||slotNo>(sess.totalSlots||12)){notFound();return;}
+    setTheme(sess.theme||"red");
+    var sl=sess.slots[slotNo]||{},state=slotState(sess,slotNo);
+    var hero=pageHero(sess,"Team Logo Submission","Slot "+bn(slotNo)+" — 🔗 Team Logo",slotNo,
+      'এই লিংকটা শুধু তোমাদের নিজের স্লটের জন্য — টিমের <b>লোগো</b>, <b>নাম</b> আর <b>ট্যাগ</b> বসালেই হয়ে যাবে। জমা দেওয়ার পর এই একই লিংক খুললেই আবার বদলাতে (edit) পারবে।');
+    if(state==="locked"){
+      app.innerHTML=hero+'<section class="card center" style="padding:42px 24px">'+
+        '<div style="font-size:44px">🔒</div><h2 style="margin-top:10px">Slot '+bn(slotNo)+' এখনো লক আছে</h2>'+
+        '<p class="helper">লোগো জমা: আগে Slot '+bn(openSlotNo(sess)||slotNo-1)+' ভরলে এই স্লট খুলবে। ততক্ষণে Player Photo লিংকে প্লেয়ারদের ছবি জমা দিয়ে রাখতে পারো।</p>'+
+        '<div class="landbtns"><a class="btn" href="?s='+code+'&photo='+slotNo+'">📸 Player Photo জমা দাও</a>'+
+        '<a class="btn2" href="?s='+code+'">বোর্ডে ফিরো</a></div></section>';
+      return;
+    }
+    if(sl.filled){
+      app.innerHTML=hero+'<section class="card center">'+
+        (sl.logo?'<img class="summarylogo" src="'+sl.logo+'" alt="টিম লোগো">':"")+
+        '<h2>'+esc(sl.teamName)+'</h2>'+
+        (sl.tag?'<div style="margin-top:9px"><span class="tagpill">'+esc(sl.tag)+'</span></div>':"")+
+        '<p class="helper"><span style="color:var(--green);font-weight:700">ভরা হয়েছে ✓</span> — কিছু বদলাতে হলে Edit করো।</p>'+
+        '<div class="submitwrap"><button class="btn full" id="sumEdit">✏️ Edit করো</button></div>'+
+        '<p class="helper"><a class="textlink" href="?s='+code+'">← বোর্ডে ফিরো</a></p></section>';
+      $("#sumEdit").onclick=function(){renderSlotForm(sess,slotNo,hero,true);};
+      return;
+    }
+    renderSlotForm(sess,slotNo,hero,false);
+  },function(e){toast(friendlyErr(e),true);notFound();});
+}
+function renderSlotForm(sess,slotNo,hero,isEdit){
+  var opts={sess:sess,slotNo:slotNo,optional:false,idPrefix:"s",modal:false};
+  app.innerHTML=hero+'<section class="card">'+logoFormHTML(opts)+
+    '<div class="submitwrap"><button class="btn full" id="sSave">'+(isEdit?"আপডেট করো ✓":"সেভ করো ✓")+'</button></div>'+
+    '<p class="helper">লোগো, নাম আর ট্যাগ এই স্লটেই বসবে — অন্য স্লটে যাওয়া লাগবে না।</p>'+
+    '<p class="helper"><a class="textlink" href="?s='+sess.code+'">← বোর্ডে ফিরো</a></p></section>';
+  bindLogoForm(opts);
+  $("#sSave").onclick=function(){
+    var data=readLogoForm(opts);
+    if(!data.logo){toast("টিমের লোগো দিন",true);return;}
+    if(!data.teamName){toast("টিমের নাম দিন",true);return;}
+    if(!data.tag){toast("টিম ট্যাগ দিন",true);return;}
+    var b=$("#sSave");b.disabled=true;b.textContent="সেভ হচ্ছে…";
+    saveSlotLogo(sess,slotNo,data).then(function(){
+      toast(isEdit?"আপডেট হয়েছে ✓":"সেভ হয়েছে ✓ Slot "+bn(slotNo)+" ভরা হয়েছে");
+      viewSlotPage(sess.code,slotNo);
+    },function(e){b.disabled=false;b.textContent=isEdit?"আপডেট করো ✓":"সেভ করো ✓";toast(friendlyErr(e),true);});
+  };
+}
+
+/* ===== player photo page (?s=CODE&photo=N) ===== */
+function viewPhotoPage(code,slotNo){
+  setBadge("Player Photo");loading();
+  loadSession(code).then(function(sess){
+    if(!sess||slotNo<1||slotNo>(sess.totalSlots||12)){notFound();return;}
+    setTheme(sess.theme||"red");
+    var sl=sess.slots[slotNo]||{};
+    var hero=pageHero(sess,"Player Photo Submission","Slot "+bn(slotNo)+" — 📸 Player Photo",slotNo,
+      'এই একটা লিংকেই এই স্লটের সবকিছু বসাও — টিমের <b>লোগো, নাম, ট্যাগ</b> আর ৪ জন প্লেয়ারের <b>ছবি, Free Fire UID আর Role</b>। লোগো দিলে সেটা লোগো বোর্ডের এই স্লটেও auto বসে যাবে; প্লেয়ারের ছবি auto <b>620×760 PNG</b> হয়ে UID নামে সেভ হবে। জমা দেওয়ার পর এই একই লিংক খুললেই সব তথ্য বদলাতে (edit) পারবে।');
+    if(photoCount(sl)===4&&sl.filled){
+      var cards=sl.players.map(function(p,i){
+        return '<div class="sumplayer"><img src="'+p.photo+'" alt="Player '+bn(i+1)+' ছবি">'+
+          '<div class="su">Player '+bn(i+1)+'<br>'+esc(p.uid)+'.png</div><div class="sr">'+esc(p.role)+'</div></div>';
+      }).join("");
+      app.innerHTML=hero+'<section class="card center">'+
+        (sl.logo?'<img class="summarylogo" src="'+sl.logo+'" alt="টিম লোগো">':"")+
+        '<h2>'+esc(sl.teamName||"")+'</h2>'+
+        (sl.tag?'<div style="margin-top:9px"><span class="tagpill">'+esc(sl.tag)+'</span></div>':"")+
+        '<p class="helper"><span style="color:var(--green);font-weight:700">✓ ৪/৪ জমা হয়েছে</span> — কিছু বদলাতে হলে Edit করো।</p>'+
+        '<div class="sumplayers">'+cards+'</div>'+
+        '<div class="submitwrap"><button class="btn full" id="sumEdit">✏️ Edit করো</button></div>'+
+        '<p class="helper"><a class="textlink" href="?s='+code+'">← বোর্ডে ফিরো</a></p></section>';
+      $("#sumEdit").onclick=function(){renderPhotoForm(sess,slotNo,hero,true);};
+      return;
+    }
+    renderPhotoForm(sess,slotNo,hero,!!(sl.filled||photoCount(sl)>0));
+  },function(e){toast(friendlyErr(e),true);notFound();});
+}
+function renderPhotoForm(sess,slotNo,hero,isEdit){
+  var sl=sess.slots[slotNo]||{},players=sl.players||[];
+  var opts={sess:sess,slotNo:slotNo,optional:true,idPrefix:"p",modal:false};
+  var playerCards="";
+  for(var i=0;i<4;i++){
+    var p=players[i]||{};
+    var roleOpts='<option value="">— Role বেছে নাও —</option>'+ROLES.map(function(r){
+      return '<option value="'+r+'"'+(p.role===r?" selected":"")+'>'+r+'</option>';
+    }).join("");
+    playerCards+='<div class="playercard"><h3>Player '+bn(i+1)+'</h3><div class="playergrid">'+
+      '<div><div class="photozone" id="phZone'+i+'" data-pastezone="1">'+
+        (p.photo?'<img src="'+p.photo+'" alt="Player '+bn(i+1)+' ছবি">':'<div class="ph"><span class="sil">👤</span>Player ছবি<br>চাপ দিয়ে সিলেক্ট করো</div>')+
+      '</div><p class="helper" style="margin-top:8px">Player ছবি</p></div>'+
+      '<div><label class="flabel" style="margin-top:2px">Free Fire UID <span class="req">*</span></label>'+
+      '<input class="finput" id="phUid'+i+'" inputmode="numeric" placeholder="যেমন: 123456789" maxlength="15" value="'+esc(p.uid||"")+'">'+
+      '<label class="flabel">Role <span class="req">*</span></label>'+
+      '<select class="finput" id="phRole'+i+'">'+roleOpts+'</select>'+
+      '<p class="filename" id="phFile'+i+'">'+(p.uid?'ফাইল হবে: <b>'+esc(p.uid)+'.png</b>':"")+'</p></div>'+
+    '</div></div>';
+  }
+  app.innerHTML=hero+'<section class="card">'+logoFormHTML(opts)+playerCards+
+    '<div class="submitwrap"><button class="btn full" id="pSave">'+(isEdit?"আপডেট করো ✓":"সেভ করো ✓")+'</button></div>'+
+    '<p class="helper">লোগো (দিলে) এই স্লটে বসবে আর নাম/ট্যাগ বোর্ডেও sync হবে; প্লেয়ারের ছবি auto 620×760 PNG হয়ে UID নামে সেভ হবে (যেমন: 123456789.png)।</p>'+
+    '<p class="helper"><a class="textlink" href="?s='+sess.code+'">← বোর্ডে ফিরো</a></p></section>';
+  bindLogoForm(opts);
+  var photos=[0,1,2,3].map(function(i){return (players[i]&&players[i].photo)||"";});
+  [0,1,2,3].forEach(function(i){
+    function setPhoto(dataUrl){
+      photos[i]=dataUrl;
+      $("#phZone"+i).innerHTML='<img src="'+dataUrl+'" alt="Player '+bn(i+1)+' ছবি">';
+      toast("Player "+bn(i+1)+"-এর ছবি বসেছে ✓");
+    }
+    bindUpload($("#phZone"+i),620,760,false,setPhoto);
+    $("#phUid"+i).addEventListener("input",function(e){
+      var v=e.target.value.replace(/[^0-9]/g,"");e.target.value=v;
+      $("#phFile"+i).innerHTML=v?'ফাইল হবে: <b>'+v+'.png</b>':"";
+    });
+  });
+  $("#pSave").onclick=function(){
+    var data=readLogoForm(opts);
+    if(!data.teamName){toast("টিমের নাম দিন",true);return;}
+    if(!data.tag){toast("টিম ট্যাগ দিন",true);return;}
+    var out=[];
+    for(var i=0;i<4;i++){
+      var uid=$("#phUid"+i).value.trim(),role=$("#phRole"+i).value;
+      if(!photos[i]){toast("Player "+bn(i+1)+"-এর ছবি দিন",true);return;}
+      if(!/^[0-9]{5,15}$/.test(uid)){toast("Player "+bn(i+1)+"-এর সঠিক Free Fire UID দিন (শুধু সংখ্যা)",true);return;}
+      if(!role){toast("Player "+bn(i+1)+"-এর Role বেছে নিন",true);return;}
+      out.push({photo:photos[i],uid:uid,role:role,filename:uid+".png"});
+    }
+    var b=$("#pSave");b.disabled=true;b.textContent="সেভ হচ্ছে…";
+    var ref=slotRef(sess.code,slotNo);
+    ref.get().then(function(doc){
+      var cur=doc.exists?doc.data():{};
+      return ref.set({
+        teamName:data.teamName,tag:data.tag,
+        logo:data.logo||cur.logo||"",
+        filled:!!(data.logo||cur.logo),
+        players:out,updatedAt:Date.now()
+      });
+    }).then(function(){
+      toast(isEdit?"আপডেট হয়েছে ✓":"সেভ হয়েছে ✓ ৪ জন প্লেয়ারের ছবি জমা হয়েছে");
+      viewPhotoPage(sess.code,slotNo);
+    },function(e){b.disabled=false;b.textContent=isEdit?"আপডেট করো ✓":"সেভ করো ✓";toast(friendlyErr(e),true);});
+  };
+}
+
+/* ===== router ===== */
+function route(){
+  var q=new URLSearchParams(location.search);
+  var code=(q.get("s")||"").toUpperCase();
+  if(code&&q.get("slot")){viewSlotPage(code,parseInt(q.get("slot"),10)||0);return;}
+  if(code&&q.get("photo")){viewPhotoPage(code,parseInt(q.get("photo"),10)||0);return;}
+  if(code){viewBoard(code);return;}
+  if(auth.currentUser){viewDashboard();return;}
+  viewLanding();
+}
+var routed=false;
+auth.onAuthStateChanged(function(){
+  if(!routed){routed=true;route();}
+});
+setTimeout(function(){if(!routed){routed=true;route();}},2500);
+</script>
+</body>
+</html>
