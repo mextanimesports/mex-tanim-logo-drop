@@ -780,7 +780,7 @@ function viewSlotPage(code,slotNo){
     if(state==="locked"){
       app.innerHTML=hero+'<section class="card center" style="padding:42px 24px">'+
         '<div style="font-size:44px">🔒</div><h2 style="margin-top:10px">Slot '+bn(slotNo)+' এখনো লক আছে</h2>'+
-        '<p class="helper">লোগো জমা: আগে Slot '+bn(openSlotNo(sess)||slotNo-1)+' ভরলে এই স্লট খুলবে। ততক্ষণে Player Photo লিংকে প্লেয়ারদের ছবি জমা দিয়ে রাখতে পারো।</p>'+
+        '<p class="helper">লোগো জমা: আগে Slot '+bn(slotNo-1)+' ভরলে এই স্লট খুলবে। ততক্ষণে Player Photo লিংকে প্লেয়ারদের ছবি জমা দিয়ে রাখতে পারো।</p>'+
         '<div class="landbtns"><a class="btn" href="?s='+code+'&photo='+slotNo+'">📸 Player Photo জমা দাও</a>'+
         '<a class="btn2" href="?s='+code+'">বোর্ডে ফিরো</a></div></section>';
       return;
