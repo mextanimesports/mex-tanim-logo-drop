@@ -663,7 +663,7 @@ function renderBoard(sess,keepScroll){
     var statusHtml;
     if(state==="filled")statusHtml='<span class="ok">ভরা হয়েছে ✓</span>';
     else if(state==="open")statusHtml='খালি স্লট<span class="lockmsg" style="color:var(--green)">খোলা আছে</span>';
-    else statusHtml='🔒 লক আছে<span class="lockmsg">লক স্লট</span><span class="lockmsg">লোগো জমা: আগে Slot '+bn(openNo||n-1)+' ভরলে খুলবে</span>';
+    else statusHtml='🔒 লক আছে<span class="lockmsg">লক স্লট</span><span class="lockmsg">লোগো জমা: আগে Slot '+bn(n-1)+' ভরলে খুলবে</span>';
     var actionHtml="";
     if(state==="filled")actionHtml='<button class="btn" data-edit="'+n+'">✏️ Edit করো</button>';
     else if(state==="open")actionHtml='<button class="btn" data-edit="'+n+'">Logo বসাও</button>';
